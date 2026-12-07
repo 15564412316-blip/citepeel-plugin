@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "citepeel-mcp": {
+      "type": "http",
+      "url": "https://citepeel.com/mcp"
+    }
+  }
+}

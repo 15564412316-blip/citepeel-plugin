@@ -1,0 +1,18 @@
+{
+  "name": "citepeel",
+  "displayName": "CitePeel GEO & AI Citation Auditor",
+  "description": "Audit why ChatGPT, Perplexity, Claude, and Google AI Overviews cite competitors instead of your website. Bundles 6 live no-JS SSR, /llms.txt, AI-404, off-site consensus, and 1v1 competitor gap MCP tools plus an actionable GEO remediation skill.",
+  "version": "3.0.1",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Audit my live website's AI search citation gaps, /llms.txt, and AI-404 routes",
+    "Compare my pricing page 1v1 against a winning competitor's AI-cited architecture",
+    "Scan my brand's off-site consensus signals across Wikidata, Hacker News, and GitHub"
+  ],
+  "author": {
+    "name": "CitePeel Research",
+    "url": "https://citepeel.com"
+  },
+  "homepage": "https://citepeel.com",
+  "repository": "https://github.com/15564412316-blip/citepeel-plugin"
+}

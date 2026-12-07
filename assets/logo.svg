@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <!-- ~11% outer transparent margin (28px) for clean rendering on both dark and light themes -->
+  <rect x="28" y="28" width="200" height="200" rx="36" fill="#111111" stroke="#FFE14D" stroke-width="8"/>
+  <!-- Architectural grid accent -->
+  <path d="M28 84H228M84 28V228" stroke="#262626" stroke-width="3"/>
+  <!-- Highlighter yellow peel fold -->
+  <path d="M164 28H192C211.882 28 228 44.1177 228 64V92L164 28Z" fill="#FFE14D"/>
+  <path d="M164 28V76C164 84.8366 171.163 92 180 92H228L164 28Z" fill="#FAFAF8"/>
+  <!-- Bold CP monogram + citation brackets -->
+  <text x="60" y="168" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="82" font-weight="900" letter-spacing="-4" fill="#FFE14D">CP</text>
+  <rect x="62" y="184" width="112" height="14" rx="4" fill="#FAFAF8"/>
+</svg>

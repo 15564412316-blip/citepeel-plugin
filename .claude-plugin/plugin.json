@@ -1,0 +1,23 @@
+{
+  "name": "citepeel",
+  "version": "3.0.1",
+  "description": "Deterministic GEO & AI Search Citation Auditor — audit live no-JS SSR pricing, 10 AI crawler rules, /llms.txt spec compliance, AI-404 guessed routes, off-site brand consensus, and 1v1 competitor citation gaps.",
+  "author": {
+    "name": "CitePeel Research",
+    "url": "https://citepeel.com"
+  },
+  "homepage": "https://citepeel.com",
+  "repository": "https://github.com/15564412316-blip/citepeel-plugin",
+  "license": "MIT",
+  "keywords": [
+    "geo",
+    "generative-engine-optimization",
+    "ai-seo",
+    "aeo",
+    "llms-txt",
+    "citations",
+    "mcp",
+    "citepeel"
+  ],
+  "mcpServers": "./.mcp.json"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "citepeel-marketplace",
+  "owner": {
+    "name": "CitePeel Research",
+    "url": "https://citepeel.com"
+  },
+  "metadata": {
+    "description": "Official CitePeel GEO & AI Search Citation Intelligence Plugin Marketplace",
+    "version": "3.0.1"
+  },
+  "plugins": [
+    {
+      "name": "citepeel",
+      "source": "./",
+      "description": "Audit live no-JS SSR pricing, 10 AI crawlers, /llms.txt spec compliance, AI-404 routes, off-site consensus, and 1v1 competitor AI citation gaps via CitePeel's remote MCP.",
+      "version": "3.0.1",
+      "category": "seo-and-growth"
+    }
+  ]
+}
