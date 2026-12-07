@@ -1,8 +1,7 @@
 {
   "name": "citepeel",
-  "displayName": "CitePeel GEO & AI Citation Auditor",
   "version": "3.0.1",
-  "description": "Audit why ChatGPT, Perplexity, Claude, and Google AI Overviews cite competitors instead of your website using CitePeel's 6 live no-JS SSR, /llms.txt, AI-404, consensus, and 1v1 competitor diff MCP tools.",
+  "description": "Audit why ChatGPT, Perplexity, Claude, and Google AI Overviews cite competitors instead of your website using 6 live no-JS SSR, /llms.txt, AI-404, consensus, and 1v1 competitor diff MCP tools.",
   "author": {
     "name": "CitePeel Research",
     "url": "https://citepeel.com"
@@ -10,9 +9,39 @@
   "homepage": "https://citepeel.com",
   "repository": "https://github.com/15564412316-blip/citepeel-plugin",
   "license": "MIT",
-  "icon": "assets/logo-400.png",
-  "skills": [
-    "skills/citepeel-geo"
+  "keywords": [
+    "geo",
+    "ai-seo",
+    "aeo",
+    "llms-txt",
+    "citations",
+    "mcp",
+    "seo-audit",
+    "citepeel"
   ],
-  "mcp": "./mcp.json"
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "CitePeel GEO Auditor",
+    "shortDescription": "Audit AI search citations, /llms.txt, and no-JS pricing",
+    "longDescription": "Peel back why ChatGPT, Perplexity, Claude, and Google AI Overviews cite competitors instead of your website. Bundles 6 strictly read-only live MCP tools (no-JS SSR pricing check, 10 AI crawlers, /llms.txt validator, AI-404 guessed routes, Wikidata/HN/GitHub consensus, and 1v1 competitor diff) plus an actionable GEO remediation skill.",
+    "developerName": "CitePeel Research",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read"
+    ],
+    "websiteURL": "https://citepeel.com",
+    "privacyPolicyURL": "https://citepeel.com/privacy/",
+    "termsOfServiceURL": "https://citepeel.com/terms/",
+    "defaultPrompt": [
+      "Audit my live website's AI search citation gaps, /llms.txt, and AI-404 routes",
+      "Compare my pricing page 1v1 against an AI-cited competitor",
+      "Scan my brand's off-site consensus signals across Wikidata, Hacker News, and GitHub"
+    ],
+    "brandColor": "#FFE14D",
+    "composerIcon": "./assets/logo-400.png",
+    "logo": "./assets/logo-400.png",
+    "logoDark": "./assets/logo-400.png",
+    "screenshots": []
+  }
 }
